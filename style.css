@@ -1,0 +1,77 @@
+.link {
+    display: inline-block;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+body {
+    text-align: center;
+}
+
+.list-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+ul, ol {
+    text-align: left;
+}
+
+.block {
+    width: 600px;
+    height: 200px;
+    background-color: black;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.text-color {
+    color: rgb(255, 255, 255);
+    width: 100px;
+    height: 30px;
+    padding-top: 80px;
+    padding-left: 250px;
+}
+
+.txt {
+    font-size: 30px;
+}
+
+.image {
+    width: 800px;
+    border: 3px solid rgb(0, 0, 0);
+    border-radius: 15px;
+    padding: 5px;
+}
+
+.side-menu {
+    position: fixed;
+    left: -200px;
+    top: 0;
+
+    width: 200px;
+    height: 100vh;
+
+    background-color: black;
+    padding: 20px;
+
+    transition: 0.3s;
+}
+
+.side-menu:hover {
+    left: 0;
+}
+
+.side-menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    transition: 0.2s;
+}
+
+.side-menu a:hover {
+    background-color: #444;
+    border-radius: 8px;
+}
